@@ -4,3 +4,8 @@
 2022年度全国選抜小学生プログラミング大会の全国大会で、優秀賞を獲得しました。プレゼンテーションは[こちら](https://youtu.be/VQ2U4-zF0E4?t=8241)
 
 ※発表終了後、司会の方が「先生方のご負担も増える」と言っていますが、正しくは「先生方のご負担が**減る**」です。
+
+
+### 使用API
+ - [face-api.js](https://github.com/justadudewhohacks/face-api.js)
+ - [ZXing](https://github.com/zxing-js/library)
